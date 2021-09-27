@@ -9,3 +9,4 @@ github.com/lib/pq
 * logrus
 Logging library
 github.com/sirupsen/logrus
+github.com/t-tomalak/logrus-easy-formatter
