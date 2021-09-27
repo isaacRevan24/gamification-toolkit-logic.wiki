@@ -5,3 +5,7 @@ github.com/gin-gonic/gin
 * pq
 Drivers de base de datos postgres
 github.com/lib/pq
+
+* logrus
+Logging library
+github.com/sirupsen/logrus
