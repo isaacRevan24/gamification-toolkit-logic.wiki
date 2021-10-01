@@ -1,12 +1,13 @@
-# Gin gonic
-Libreria de server http del proyecto.
+# Rest server library
 * github.com/gin-gonic/gin
 
-# pq
-Drivers de base de datos postgres
+# Database driver
 * github.com/lib/pq
 
-# logrus
-Logging library
+# Logging
 * github.com/sirupsen/logrus
-* github.com/t-tomalak/logrus-easy-formatter
+* github.com/t-tomalak/logrus-easy-formatter 
+
+# Testing
+* github.com/onsi/gomega/...
+* github.com/onsi/ginkgo/ginkgo
