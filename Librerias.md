@@ -12,3 +12,5 @@
 * github.com/onsi/gomega/...
 * github.com/onsi/ginkgo/ginkgo
 * github.com/golang/mock/gomock
+* github.com/golang/mock/mockgen
+
